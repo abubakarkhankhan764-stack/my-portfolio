@@ -1,0 +1,83 @@
+body{
+    background:#1e293b;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+h1{
+    color:#00ffcc;
+}
+
+button{
+    background:#00ffcc;
+    color:black;
+    padding:15px 25px;
+    border:none;
+    border-radius:10px;
+    nav{
+    background:#00ffcc;
+    padding:15px;
+    text-align:center;
+    .card{
+    background:#334155;
+    padding:20px;
+    margin:20px;
+    border-radius:15px;
+nav{
+    background:#00ffcc;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:20px;
+    font-weight:bold;
+}
+}<div class="card">
+    <h3>My Skills</h3>
+    <p>HTML, CSS, JavaScript</p>
+</div>
+nav {
+    text-align: center;
+    margin: 20px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00ffd5;
+}.project {
+    background: #2f3b52;
+    padding: 15px;
+    margin: 15px auto;
+    width: 80%;
+    border-radius: 10px;
+}.calculator {
+    text-align: center;
+    margin-top: 40px;
+}
+
+#display {
+    width: 220px;
+    height: 40px;
+    font-size: 22px;
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+.calculator button {
+    width: 50px;
+    height: 50px;
+    margin: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
